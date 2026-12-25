@@ -22,7 +22,8 @@ public class StringEqual {
 		}else {
 			for(int i=0; i<str.length(); i++) {
 				
-				if(str.charAt(i) !=str1.charAt(i)) {
+				if(str.charAt(i) !=str1.charAt(i)) {           //comparing string use not if it is correct then k
+					                                           //it will show not equal
 					isequl=false;
 					
 					break;
