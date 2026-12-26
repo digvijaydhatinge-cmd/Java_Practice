@@ -15,8 +15,6 @@ public class DuplicateElement {
 				if(arr[i] == arr[j]) {
 					System.out.print("  "+arr[i]);
 				}else {
-					System.out.println(arr[i]);
-				}
 			}
 		
 		}
