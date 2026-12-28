@@ -7,10 +7,13 @@ public class Frequency {
 
         boolean[] visited = new boolean[arr.length];  //initial new boolean size is y and value become a false it means not visited yet  //it create new array and it initialize with false value
 
-        for (int i = 0; i < arr.length; i++) {
-
-            if (visited[i]) {
-                continue;                    //if visited is true then goes to next element and if it is not visited then it will go to next line and check the frequency of that element
+        for(int i=0; i<arr.length; i++) {
+        	
+        	  if(visited[i]) {
+        		  
+        		  continue;
+        	
+                                              	//if visited is true then goes to next element and if it is not visited then it will go to next line and check the frequency of that element
             }
 
             int count = 1;          //we initialize count 1 because element is at least once in the array
