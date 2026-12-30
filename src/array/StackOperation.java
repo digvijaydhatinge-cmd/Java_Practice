@@ -17,7 +17,7 @@ public class StackOperation {
         	System.out.println(" 2. remove Element");
         	System.out.println(" 3. peek Element");
         	System.out.println(" 4. exit");
-        	System.out.println("enter your choice");
+        	System.out.println("enter your choice :");
         	
         	
         	choice=sc.nextInt();
